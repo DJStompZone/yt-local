@@ -143,6 +143,12 @@ Pull requests and issues are welcome
 
 For coding guidelines and an overview of the software architecture, see the [HACKING.md](docs/HACKING.md) file.
 
+## GPG public KEY
+
+```bash
+72CFB264DFC43F63E098F926E607CE7149F4D71C
+```
+
 ## Public instances
 
 yt-local is not made to work in public mode, however there is an instance of yt-local in public mode but with less features
