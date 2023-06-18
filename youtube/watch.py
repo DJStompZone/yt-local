@@ -686,6 +686,7 @@ def get_watch_page(video_id=None):
 
     # prefix urls, and other post-processing not handled by yt_data_extract
     for item in info['related_videos']:
+        item['thumbnail'] = "https://i.ytimg.com/vi/{}/hqdefault.jpg".format(item['id']) # set HD relateds thumbnail videos
         util.prefix_urls(item)
         util.add_extra_html_info(item)
     for song in info['music_list']:
