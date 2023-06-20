@@ -153,7 +153,7 @@ For coding guidelines and an overview of the software architecture, see the [HAC
 
 yt-local is not made to work in public mode, however there is an instance of yt-local in public mode but with less features
 
-- <https://06ff-93-95-230-133.ngrok-free.app/https://www.youtube.com/>
+- <https://1cd1-93-95-230-133.ngrok-free.app/https://youtube.com>
 
 ## License
 
