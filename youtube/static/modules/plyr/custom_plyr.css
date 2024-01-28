@@ -20,3 +20,12 @@ e.g. Firefox playback speed options */
 .plyr:fullscreen video {
     max-height: initial;
 }
+
+.plyr__preview-thumb__image-container {
+    width: 158px;
+    height: 90px;
+}
+
+.plyr__preview-thumb {
+    bottom: 100%;
+}
