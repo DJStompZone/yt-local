@@ -382,7 +382,7 @@ def extract_info(video_id, use_invidious, playlist_id=None, index=None):
 
         # Update 4/26/23, these URLs will randomly start returning 403
         # mid-playback and I'm not sure why
-        gevent.spawn(fetch_player_response, 'android', video_id)
+        gevent.spawn(fetch_player_response, 'android_music', video_id)
     )
     gevent.joinall(tasks)
     util.check_gevent_exceptions(*tasks)
