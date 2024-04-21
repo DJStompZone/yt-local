@@ -693,12 +693,12 @@ INNERTUBE_CLIENTS = {
                 'hl': 'en',
                 'gl': 'US',
                 'clientName': 'ANDROID',
-                'clientVersion': '19.12.36',
+                'clientVersion': '19.15.35',
                 'osName': 'Android',
                 'osVersion': '14',
                 'androidSdkVersion': 34,
                 'platform': 'MOBILE',
-                'userAgent': 'com.google.android.youtube/19.13.36 (Linux; U; Android 14; en_US; Google Pixel 6 Pro) gzip'
+                'userAgent': 'com.google.android.youtube/19.15.35 (Linux; U; Android 14; en_US; Google Pixel 6 Pro) gzip'
             }
         },
         'INNERTUBE_CONTEXT_CLIENT_NAME': 3,
