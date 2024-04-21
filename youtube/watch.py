@@ -344,7 +344,7 @@ def _add_to_error(info, key, additional_message):
 def fetch_player_response(client, video_id):
     return util.call_youtube_api(client, 'player', {
         'videoId': video_id,
-        'params': 'CgIIAQ==',
+        'params': 'CgIIAdgDAQ==',
     })
 
 
