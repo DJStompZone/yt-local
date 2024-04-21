@@ -674,12 +674,12 @@ INNERTUBE_CLIENTS = {
                 'hl': 'en',
                 'gl': 'US',
                 'clientName': 'ANDROID_MUSIC',
-                'clientVersion': '6.44.54',
+                'clientVersion': '6.48.51',
                 'osName': 'Android',
                 'osVersion': '14',
                 'androidSdkVersion': 34,
                 'platform': 'MOBILE',
-                'userAgent': 'com.google.android.apps.youtube.music/6.44.54 (Linux; U; Android 14; US) gzip'
+                'userAgent': 'com.google.android.apps.youtube.music/6.48.51 (Linux; U; Android 14; US) gzip'
             }
         },
         'INNERTUBE_CONTEXT_CLIENT_NAME': 21,
