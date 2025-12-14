@@ -13,3 +13,5 @@ latest-dist.zip
 *.zip
 *venv*
 flycheck_*
+*.log
+dist/
